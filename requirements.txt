@@ -1,0 +1,24 @@
+# ==============================================================================
+# Requirements for DRISHTI 1.0 Project
+# Environment: machine-learning (Python 3.12)
+# Verified for omni_drishti.ipynb, check_submission_group.py, and demo notebooks
+# ==============================================================================
+
+# Deep Learning Frameworks
+torch>=2.5.0
+torchvision>=0.20.0
+tensorflow>=2.16.0
+
+# Scientific Computing & Data Analysis
+numpy>=1.26.0
+pandas>=2.0.0
+scipy>=1.13.0
+scikit-learn>=1.5.0
+
+# Image Processing & Visualization
+Pillow>=10.0.0
+matplotlib>=3.8.0
+
+# Jupyter Notebook Execution
+ipykernel>=6.29.0
+

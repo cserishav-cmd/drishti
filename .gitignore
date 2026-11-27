@@ -1,0 +1,29 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Virtual Environments
+drishti_1/
+venv/
+.venv/
+env/
+ENV/
+
+# Large ZIP archives (>100MB GitHub limit and local archives)
+test1B.zip
+test2A.zip
+test2B.zip
+*.zip
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
